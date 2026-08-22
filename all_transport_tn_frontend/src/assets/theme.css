@@ -1,0 +1,38 @@
+:root {
+  --gradient-primary: linear-gradient(135deg, #16a34a 0%, #22c55e 100%);
+  --gradient-secondary: linear-gradient(135deg, #2563eb 0%, #3b82f6 100%);
+  --gradient-accent: linear-gradient(135deg, #8b5cf6 0%, #a78bfa 100%);
+  --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.06);
+  --shadow-soft-hover: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+body {
+  background: var(--v-theme-background, #f8fafc);
+}
+
+.gradient-primary {
+  background: var(--gradient-primary) !important;
+  color: white !important;
+}
+.gradient-secondary {
+  background: var(--gradient-secondary) !important;
+  color: white !important;
+}
+.gradient-accent {
+  background: var(--gradient-accent) !important;
+  color: white !important;
+}
+
+.soft-card {
+  box-shadow: var(--shadow-soft) !important;
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+  border: none !important;
+}
+.soft-card:hover {
+  box-shadow: var(--shadow-soft-hover) !important;
+  transform: translateY(-2px);
+}
+
+.v-application {
+  font-family: "Inter", "Segoe UI", sans-serif;
+}

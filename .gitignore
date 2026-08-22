@@ -1,0 +1,54 @@
+# === Secrets & environnement ===
+.env
+.env.local
+.env.production
+.env.*.local
+*.pem
+*.key
+*.crt
+settings_local.py
+
+# === Django backend ===
+__pycache__/
+*.py[cod]
+*$py.class
+db.sqlite3
+db.sqlite3-journal
+venv/
+.venv/
+env/
+*.log
+media/
+staticfiles/
+
+# === Vue / Vite frontend ===
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vite/
+
+# === Cloudflare Tunnel ===
+cloudflared/
+*-cert.json
+*credentials*.json
+
+# === VMware ===
+*.vmdk
+*.vmem
+*.vmss
+*.vmsn
+*.nvram
+*.vswp
+*.log
+
+# === Clés SSH ===
+id_rsa
+id_rsa.pub
+*.ppk
+
+# === Système ===
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
