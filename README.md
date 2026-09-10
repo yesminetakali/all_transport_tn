@@ -43,4 +43,3 @@ runfront
 ## Notes
 
 - Les fichiers sensibles (`.env`, `db.sqlite3`, clés, credentials) sont exclus du dépôt via `.gitignore`.
-- Un tunnel Cloudflare peut être utilisé pour exposer temporairement une démo en ligne.
